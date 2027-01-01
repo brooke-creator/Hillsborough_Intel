@@ -1,12 +1,6 @@
 First Name,Last Name,Phone,Mailing Address,Mailing City,Mailing State,Mailing Zip,Property Address,Property City,Property State,Property Zip,Lead Type,Document Type,Date Filed,Document Number,Amount/Debt Owed,Seller Score,Motivated Seller Flags,Filer,Source,Public Records URL
-PROPERTY TRUST I,OPENDOOR,,8613 COTTONWAY LN,TAMPA,FL,,8613 COTTONWAY LN,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026486006,,100,Lis pendens | Pre-foreclosure | Mortgage foreclosure | LLC / corp owner,CLICK N CLOSE INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TITLING TRUST,POINT,,8102 STONEFIELD WAY,TAMPA,FL,,8102 STONEFIELD WAY,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026484765,,100,Lis pendens | Pre-foreclosure | Mortgage foreclosure | LLC / corp owner,DEUTSCHE BANK NATIONAL TRUST TRU / NOVASTAR HOME EQUITY LOAN ASSET BACKED CERTIFICATES / NOVASTAR MORTGAGE FUNDING TRUST,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 COUNTY CODE ENFORCEMENT BOARD,HILLSBOROUGH,,ST PETERSBURG,TAMPA,FL,,ST PETERSBURG,TAMPA,FL,,Lis Pendens,LP,2026-12-30,2026505088,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"CARRINGTON MORTGAGE SERVICES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JERMAINE M,SMITH,,12191 ORCHID ASH ST,RIVERVIEW,FL,,12191 ORCHID ASH ST,RIVERVIEW,FL,,Lis Pendens,LP,2026-12-30,2026505020,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,FREEDOM MORTGAGE CORPORATION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-"JR. A/K/A WALTER M. FULLER, JR. A/K/A WALTER FULLER, DECEASE",AS KNOWN HEIR OF WALTER MICHAEL FULLER,,13730 PLAINVIEW RD,ODESSA,FL,,13730 PLAINVIEW RD,ODESSA,FL,,Lis Pendens,LP,2026-12-30,2026504630,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"WELLS FARGO BANK, N.A. AS TRUSTEE FOR OPTION ONE MORTGAGE LOAN TRUST 2007-FXD2",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HILARIO HAYDEE,ESCOBAR-,,3519 SAN MOISE PL,PLANT CITY,FL,,3519 SAN MOISE PL,PLANT CITY,FL,,Lis Pendens,LP,2026-12-30,2026504256,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,DESMOND ROWDEN LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TEEL AS KNOWN HEIR OF JOHNNY TEEL,ANTHONY,,7008 COLLEY RD,ODESSA,FL,,7008 COLLEY RD,ODESSA,FL,,Lis Pendens,LP,2026-12-30,2026504217,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"THE BANK OF NEW YORK AS TRUSTEE FOR THE CERTIFICATEHOLDERS OF THE CWABS, INC., ASSET-BACKED CERTIFIC / THE BANK OF NEW YORK MELLON",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHANNA,ELLIS,,1301 S HOWARD AVE,UNIT B12,FL,,1301 S HOWARD AVE,UNIT B12,FL,,Lis Pendens,LP,2026-12-30,2026504110,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,WSC 1 LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JOSE,GAVINO,,1011 S MOODY AVE,UNIT 12,FL,,1011 S MOODY AVE,UNIT 12,FL,,Lis Pendens,LP,2026-12-29,2026503090,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,TRUIST BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ELAINE,INNISS,,12903 N 53RD ST,TEMPLE TERRACE,FL,,12903 N 53RD ST,TEMPLE TERRACE,FL,,Lis Pendens,LP,2026-12-29,2026502997,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,TRUIST BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LOPEZ SALVADOR A,BATISTA,,10544 BERMUDA ISLE DR,TAMPA,FL,,10544 BERMUDA ISLE DR,TAMPA,FL,,Lis Pendens,LP,2026-12-29,2026502659,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"WILMINGTON SAVINGS FUND SOCIETY, FSB, NOT IN ITS INDIVIDUAL CAPACITY BUT SOLELY AS TRUSTEE OF ANGEL",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -28,6 +22,10 @@ LAYTON,SMITH,,2412 PINECREST DR,LUTZ,FL,,2412 PINECREST DR,LUTZ,FL,,Lis Pendens,
 TO DEVELOP COMMUNITIES OF TAMPA INC,CORPORATION,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-23,2026497379,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | LLC / corp owner,E S WINDOWS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 AND R PLACE LLC,H,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-23,2026497378,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | LLC / corp owner,BALM PROFESSIONAL CENTER OWNERS ASSOC INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LLC,REVFF,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-17,2026487020,,95,Lis pendens | Pre-foreclosure | Mortgage foreclosure | LLC / corp owner,THE GRAND RESERVE CONDOMINIUMS ASN AT TAMPA INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+"JR. A/K/A WALTER M. FULLER, JR. A/K/A WALTER FULLER, DECEASE",AS KNOWN HEIR OF WALTER MICHAEL FULLER,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-30,2026504630,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"WELLS FARGO BANK, N.A. AS TRUSTEE FOR OPTION ONE MORTGAGE LOAN TRUST 2007-FXD2",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+HILARIO HAYDEE,ESCOBAR-,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-30,2026504256,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,DESMOND ROWDEN LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+TEEL AS KNOWN HEIR OF JOHNNY TEEL,ANTHONY,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-30,2026504217,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,"THE BANK OF NEW YORK AS TRUSTEE FOR THE CERTIFICATEHOLDERS OF THE CWABS, INC., ASSET-BACKED CERTIFIC / THE BANK OF NEW YORK MELLON",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JOHANNA,ELLIS,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-30,2026504110,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,WSC 1 LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SEAN MCGLINN,A/S/O,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-30,2026503422,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,NEWREZ LLC / SHELLPOINT MORTGAGE SERVICING,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ,ISPC,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-29,2026502479,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure | New this week,TRUIST BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 C,REYES,,7626 DUNBRIDGE DR,ODESSA,FL,,7626 DUNBRIDGE DR,ODESSA,FL,,Lis Pendens,LP,2026-12-23,2026498177,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,ROCKET MORTGAGE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -92,23 +90,6 @@ BUSCH EMPLOYEES CREDIT UNION,ANHEUSER,,3209 E BUSCH BLVD,TAMPA,FL,,3209 E BUSCH 
 OLGAMILESKA RIVER,MATEO,,7505 EASTMOOR CT,TAMPA,FL,,7505 EASTMOOR CT,TAMPA,FL,,Lis Pendens,LP,2026-12-17,2026487763,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,LAKEVIEW LOAN SERVICING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SYDELLE,MONTANEZ,,1442 TAHITIAN SUNRISE DR,PLANT CITY,FL,,1442 TAHITIAN SUNRISE DR,PLANT CITY,FL,,Lis Pendens,LP,2026-12-17,2026487730,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,LAKEVIEW LOAN SERVICING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 RODRIGUEZ JUAN PABLO,AGETE,,14005 ARBOR KNOLL CIR,TAMPA,FL,,14005 ARBOR KNOLL CIR,TAMPA,FL,,Lis Pendens,LP,2026-12-17,2026487418,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,AMERIHOME MORTGAGE CO LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANIEL,GONZALEZ,,15025 RAILS RD,ODESSA,FL,,15025 RAILS RD,ODESSA,FL,,Lis Pendens,LP,2026-12-16,2026486869,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,PLANET HOME LENDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JENNIFER LEE,COCHRANE,,5541 LOGAN CAVE AVE,WIMAUMA,FL,,5541 LOGAN CAVE AVE,WIMAUMA,FL,,Lis Pendens,LP,2026-12-16,2026486867,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,CARRINGTON MORTGAGE SERVICES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUAN,RANGEL,,1009 CAMEO CREST LN,VALRICO,FL,,1009 CAMEO CREST LN,VALRICO,FL,,Lis Pendens,LP,2026-12-16,2026486837,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,"ROCKET MORTGAGE, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BENETTYE GRIFFIN,DAVIS,,2016 E 21ST AVE,TAMPA,FL,,2016 E 21ST AVE,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026486764,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,EXCEL CAPITAL SOLUTIONS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LA ROSA SHEYLA,DE,,7705 STILL LAKES DR,ODESSA,FL,,7705 STILL LAKES DR,ODESSA,FL,,Lis Pendens,LP,2026-12-16,2026486712,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,PLANET HOME LENDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARY D,CRUMITY,,2810 NESMITH ESTATES LN,PLANT CITY,FL,,2810 NESMITH ESTATES LN,PLANT CITY,FL,,Lis Pendens,LP,2026-12-16,2026486395,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,CENTERSTATE BANK N.A / COMMUNITY NATIONAL BANK / SOUTHSTATE BANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHIRLEY DEMOSS (DECEASED),ANN,,18913 CRESCENT RD,ODESSA,FL,,18913 CRESCENT RD,ODESSA,FL,,Lis Pendens,LP,2026-12-16,2026486009,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,ROCKET MORTGAGE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JACQUELINE,RAMOS,,5811 N 16TH ST,TAMPA,FL,,5811 N 16TH ST,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026485641,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,SELL QUICK TAMPA LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VISTA PALMS CLUB PLAN,CLUB,,18625 RUSTIC WOODS TRL,ODESSA,FL,,18625 RUSTIC WOODS TRL,ODESSA,FL,,Lis Pendens,LP,2026-12-16,2026485621,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,FREEDOM MORTGAGE CORP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MEGAN,HARRIS,,4405 BIRCHWOOD CT,TAMPA,FL,,4405 BIRCHWOOD CT,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026485535,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,FREEDOM MORTGAGE CORP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PAULENA RASHE,MILE,,2016 E GENESEE ST,TAMPA,FL,,2016 E GENESEE ST,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026485486,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,PLANET HOME LENDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLENE GAYE,CORTESE,,1710 MOBILE AVE,TAMPA,FL,,1710 MOBILE AVE,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026485331,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,FIFTH THIRD BANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CYNTHIA C,DAUGHERTY,,3901 SANTEE WAY,VALRICO,FL,,3901 SANTEE WAY,VALRICO,FL,,Lis Pendens,LP,2026-12-16,2026485298,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,FREEDOM MORTGAGE CORPORATION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RICHARD,WOYCHOWSKI,,1425 E PARK CIR,TAMPA,FL,,1425 E PARK CIR,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026485007,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,CITIBANK NA TRU / NEW RESIDENTIAL MORTGAGE LOAN TRUST 2019-4,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GABBEE,LEE,,17334 WHITE MANGROVE DR,WIMAUMA,FL,,17334 WHITE MANGROVE DR,WIMAUMA,FL,,Lis Pendens,LP,2026-12-16,2026484993,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,LAKEVIEW LOAN SERVICING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL JR,KIDDER,,1516 E WATERS AVE,TAMPA,FL,,1516 E WATERS AVE,TAMPA,FL,,Lis Pendens,LP,2026-12-16,2026484833,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,LAKEVIEW LOAN SERVICING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHNATHAN,YANCY,,15412 PEACH STONE PL,RUSKIN,FL,,15412 PEACH STONE PL,RUSKIN,FL,,Lis Pendens,LP,2026-12-16,2026484830,,90,Lis pendens | Pre-foreclosure | Mortgage foreclosure,NEWREZ LLC / SHELLPOINT MORTGAGE SERVICING,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 GEORGE,DRITSAS,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-23,2026497642,,85,Lis pendens | Pre-foreclosure | Mortgage foreclosure,"ROCKET MORTGAGE, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CONNOR,OLITSKY,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-22,2026496203,,85,Lis pendens | Pre-foreclosure | Mortgage foreclosure,ROCKET MORTGAGE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 RICHARD,COLLACHI,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-18,2026491684,,85,Lis pendens | Pre-foreclosure | Mortgage foreclosure,SELENE FINANCE LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -164,11 +145,11 @@ MARSHALL ELAINE,DANIELS,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505038,,45,Judg
 KEITH LARNELL III,RICHARDSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505037,,45,Judgment lien | New this week,FIRST INVESTORS SERVICING CORP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DAVIN B,TRUEDELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505035,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 OTERO DANIELA,BERGUELICH,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505033,,45,Judgment lien | New this week,"CARMAX AUTO FINANCE / CARMAX BUSINESS SERVICES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAUN M,STEEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505028,,45,Judgment lien | New this week,"DISCOVER BANK / CAPITAL ONE, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+SHAUN M,STEEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505028,,45,Judgment lien | New this week,"CAPITAL ONE, N.A. / DISCOVER BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 GREAVES JACQUELINE A,KENTISH,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505022,,45,Judgment lien | New this week,BARCLAYS BANK DELAWARE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TOMAS,POZO,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505021,,45,Judgment lien | New this week,HS FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JAMES NORTON,CRUICKSHANK,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505014,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAMOS NATASHA IVELISSE,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505004,,45,Judgment lien | New this week,WATERSIDE MHP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+RODRIGUEZ,NATASHA,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026505004,,45,Judgment lien | New this week,WATERSIDE MHP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ANTHONY,HAMMOND,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504993,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 BRUCE LEE,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504992,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TERRANCE LAMONT,HUGGINS,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504989,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -238,7 +219,7 @@ JOMANI RICARDO,ORTA,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504872,,45,Judgment
 JEFFREY MARK,TILLMAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504871,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JAMES NORTON,CRUICKSHANK,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504861,,45,Judgment lien | New this week,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SUSAN,BUCCI,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504853,,45,Judgment lien | New this week,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL,SCHANKOWITZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504825,,45,Judgment lien | New this week,BELARA LAKES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+KRYSTAL,SHANKOWITZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504825,,45,Judgment lien | New this week,BELARA LAKES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DAREEK Q,LAWTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504711,,45,Judgment lien | New this week,"GLOBAL LENDING SERVICES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SHAYLA,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504702,,45,Judgment lien | New this week,"PORTFOLIO RECOVERY ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 PRIMETIME AUCTION,DANNY'S,,,,FL,,,,FL,,Judgment,JUD,2026-12-30,2026504647,,45,Judgment lien | New this week,STRAWBERRY HILL SC LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -944,7 +925,7 @@ JAQUAN LAVAR,ALLEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498985,,45,Judgment 
 SIERRA EDWARDS,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498872,,45,Judgment lien | New this week,SN TAMPA LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ANTWANESHA,TURNER,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498871,,45,Judgment lien | New this week,GARDEN 30TH ST PROPERTY LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JAMES,CROOK,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498867,,45,Judgment lien | New this week,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LISA A.,FEDERLE,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498866,,45,Judgment lien | New this week,"ONEMAIN FINANCIAL GROUP, LLC AS SERVICER FOR (""ASF"") WILMINGTON TRUST, N.A., AS ISSUER LOAN TRUSTEE",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+LISA,FEDERLE,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498866,,45,Judgment lien | New this week,"ONEMAIN FINANCIAL GROUP, LLC AS SERVICER FOR (""ASF"") WILMINGTON TRUST, N.A., AS ISSUER LOAN TRUSTEE",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SARAH M,FRANCKLIN,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498861,,45,Judgment lien | New this week,"CAVALRY SPV I, LLC / SYNCHRONY BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ARIANA,LEAKE,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498766,,45,Judgment lien | New this week,BMF V FL SEVEN LAKES CARROLLWOOD LLC / SEVEN LAKES AT CARROLLWOOD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JACOBS,ARTYANNA,,,,FL,,,,FL,,Judgment,JUD,2026-12-28,2026498761,,45,Judgment lien | New this week,LAKEVIEW OAKS APARTMENTS / LVO COLLIER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2252,7 +2233,7 @@ RUBISNEL HIDALGO,GRILLO,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494320,,40,Judg
 JOHNNY M III,CARTER,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494317,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MUHAMMAD ABDUR RAHMAN IBN,HASAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494295,,40,Judgment lien,CLERK OF CIRCUIT COURT,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JANIRA,VASCONEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494292,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARIBEL,VELEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494290,,40,Judgment lien,UPWARD AMERICA SOUTHEAST PROPERTY OWNER LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+GABRIELA,LANDEROS,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494290,,40,Judgment lien,UPWARD AMERICA SOUTHEAST PROPERTY OWNER LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ASHLEY,GULLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494288,,40,Judgment lien,"SKYE OAKS OWNER, LLC DBA SKYE OAKS",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JOSE ANTONIO JR,CANTILLO,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494287,,40,Judgment lien,"CAL AM PROPERTIES INC / D/B/A VILLAGE OF TAMPA,",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 RANDY LEE,MCALLISTER,,,,FL,,,,FL,,Judgment,JUD,2026-12-22,2026494284,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2369,7 +2350,7 @@ MIGUEL A,ROMERO,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493369,,40,Judgment lie
 DESIREE MARIE,AGOSTO,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493357,,40,Judgment lien,SECURITY CREDIT SERVICES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TORI,SPRUILL,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493339,,40,Judgment lien,"ISPC, INC. / THE INDEPENDENT SAVINGS PLAN COMPANY",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MIOSOTIS,CONILL-VALDES,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493337,,40,Judgment lien,ISPC / THE INDEPENDENT SAVINGS PLAN COMPANY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SOPHIA,ALONSO,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493332,,40,Judgment lien,WALTRIP DESMOND / DW TO LLC / WALTRIP DAVID,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+SOPHIA,ALONSO,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493332,,40,Judgment lien,DW TO LLC / WALTRIP DAVID / WALTRIP DESMOND,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 FRANK,ZAPATA,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493285,,40,Judgment lien,"CAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MAURICE,UCHEGBU,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493251,,40,Judgment lien,"CAPITAL ONE, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JOSEPH III,FRAIZER,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026493249,,40,Judgment lien,"INWOOD PARK TAMPA OWNER, LLC / THE OAKS OF WOODLAND PARK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2405,7 +2386,7 @@ STEPHANIE,FREDERICK,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492899,,40,Judgment
 OJEDA,DELFINO,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492896,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JAVONE Q,NALL,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492885,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 KEITH L,SCOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492865,,40,Judgment lien,ABSOLUTE RESOLUTIONS INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARNEIQWA,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492846,,40,Judgment lien,"COMPTON PLACE ASSOCIATES, LLC / COMPTON PLACE APARTMENTS",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+MARNEIQWA,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492846,,40,Judgment lien,"COMPTON PLACE APARTMENTS / COMPTON PLACE ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MARKESIA ALECE,BODERICK,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492843,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JOHN ANTHONY,COLETTI,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492834,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LAQUEASHA SHAWTA,FARLOW,,,,FL,,,,FL,,Judgment,JUD,2026-12-21,2026492833,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2596,7 +2577,7 @@ ERNESTO TORRES,CABRERA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491673,,40,Judgm
 ANGELISA,VELASQUES,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491658,,40,Judgment lien,MIDLAND CREDIT MANAGEMENT INC.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 BRITTANY,ANGELINI,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491638,,40,Judgment lien,TAH MS BORROWER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MOHAMED,KHALIL,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491611,,40,Judgment lien,THE AVA APARTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE A,VARGAS,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491607,,40,Judgment lien,"FIFTH THIRD BANK, NATIONAL ASSOCIATION",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JOEL,VARGAS,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491607,,40,Judgment lien,"FIFTH THIRD BANK, NATIONAL ASSOCIATION",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LISA M,WILLIAMSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491564,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ADELAIDO,BAUTISTA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491560,,40,Judgment lien,"PARADISE VILLAGE MHC, LLC / PARADISE VILLAGE MOBILE HOME COMMUNITY",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 HEIDI LYNN,MCDOWELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491555,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2608,7 +2589,7 @@ ERIC JOSEPH,MURRAY,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491535,,40,Judgment 
 MAITE,CASTILLO,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491526,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 STACIA HELENE,BUKOWSKI,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491525,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TRINITY,LASING,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491515,,40,Judgment lien,TIMBERFALLS 113 HOLDINGS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHNATHAN,ALLEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491510,,40,Judgment lien,"SKYE RESERVE / 1918 PLANTATION KEY OWNER, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JOHNATHAN,ALLEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491510,,40,Judgment lien,"1918 PLANTATION KEY OWNER, LLC / SKYE RESERVE",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TIRADO STEVEN,ARZOLA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491508,,40,Judgment lien,ONEMAIN FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 EBONI D.,CHRISTIE,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491495,,40,Judgment lien,THE GRAND RESERVE AT TAMPA PALMS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MELISSA,SPIES,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491484,,40,Judgment lien,JEFFERSON CAPITAL SYSTEMS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2642,14 +2623,14 @@ CHRISTA QUINN MARIE,LEE,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491243,,40,Judg
 GARL,ZIMMERMAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491242,,40,Judgment lien,ISPC / THE INDEPENDENT SAVINGS PLAN COMPANY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JORGE ENRIQUE,ATENCIO,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491238,,40,Judgment lien,SECURITY CREDIT SERVICES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JAKERRIUS TREVON,MIMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491235,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JORGE,ZULUETA-SOSA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491228,,40,Judgment lien,"ISPC, INC / ISPC FINANCING TRUST 2025-1",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JORGE,ZULUETA-SOSA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491228,,40,Judgment lien,"ISPC FINANCING TRUST 2025-1 / ISPC, INC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ERISBEL M,GARCIA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491224,,40,Judgment lien,"CAPITAL ONE, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 BERTRAM,FLOWERS,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491213,,40,Judgment lien,"ISPC, INC. / THE INDEPENDENT SAVINGS PLAN COMPANY",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JUSTIN,SKAGGS,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491209,,40,Judgment lien,ISPC / THE INDEPENDENT SAVINGS PLAN COMPANY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ASHLEY,AMARAL,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491200,,40,Judgment lien,FORD MOTOR CREDIT COMPANY LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JEROME JERRY,TORO,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491195,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 OREILLY ERNESTO,PENA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491194,,40,Judgment lien,ELAN FINANCIAL SERVICES / U.S. BANK NATIONAL ASSOCIATION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LACEY,ELLIOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491191,,40,Judgment lien,"THE INDEPENDENT SAVINGS PLAN COMPANY / ISPC, INC.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+LACEY,ELLIOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491191,,40,Judgment lien,"ISPC, INC. / THE INDEPENDENT SAVINGS PLAN COMPANY",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CAMRON ALONZO,WINDHAM,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491186,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MARCIA,MORGAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491180,,40,Judgment lien,"CAPITAL ONE, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TRAVIS LEROY,FINLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026491163,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -2693,7 +2674,7 @@ OLIN C,SALTER,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490871,,40,Judgment lien,
 DALISE KING,AKA,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490869,,40,Judgment lien,WRDG T3A LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JOHN JOSEPH,MCNEELEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490868,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DULCE,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490840,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHELLE L.,NICKERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490839,,40,Judgment lien,"ONEMAIN FINANCIAL GROUP, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+MICHELLE,NICKERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490839,,40,Judgment lien,"ONEMAIN FINANCIAL GROUP, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ALEXANDER D,WALKINE,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490837,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ANGELA MARIE,DAVENPORT,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490831,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 HECTOR,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-18,2026490826,,40,Judgment lien,BOKAS STEPHEN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -3382,7 +3363,7 @@ ALEXUS TIERA,MURPHY,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487105,,40,Judgment
 MARESHA KENYETTA,MURPHY,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487097,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DAVID LEE,MITCHELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487094,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 PILA NICOLE,MIRANDA,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487085,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CURTIS VARNELL,SMITH,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487077,,40,Judgment lien,BIG WILDGRASS FL LLC / WILDGRASS APARTMENTS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+FELICIA ROCHEA,FLEMMING,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487077,,40,Judgment lien,BIG WILDGRASS FL LLC / WILDGRASS APARTMENTS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CARLOS MAXIMO JR,ORTIZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487072,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CARLOS MAXIMO,ORTIZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487070,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 KEVIN,AREL,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487069,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -3413,328 +3394,6 @@ CAMERON A,HUNT,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487021,,40,Judgment lien
 VALARIE A,MARTIN,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487015,,40,Judgment lien,CITIBANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CULTURE SOUTH TAMPA,KAVA,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487014,,40,Judgment lien,HIMES TAMPA LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LA CRUZ MARIA,DE,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487013,,40,Judgment lien,PALMS AT SAND LAKE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUIS A. CRUZ,AKA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486883,,40,Judgment lien,HUNTERS RUN APARTMENTS / HUNTERS RUN PARTNERS LTD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMALLE M,THOMAS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486876,,40,Judgment lien,LAKEVIEW OAKS APARTMENTS / LVO COLLIER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NIKKI,BROWN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486872,,40,Judgment lien,SUNCOAST CREDIT UNION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AMANZO DEWAYNE,EVANS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486871,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KAMAREYA,FLEMING,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486870,,40,Judgment lien,RIVERTREE LANDING OWNER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KONROD,CLARKE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486868,,40,Judgment lien,HERITAGE COVE APARTMENTS / HERITAGE COVE HOLDINGS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE LUIS,MARRERO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486866,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSARIO,CHAVEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486861,,40,Judgment lien,DELACRUZ GEORGINA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARY M,LAURO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486856,,40,Judgment lien,DISCOVER BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMILIANO JR,HEREDIA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486855,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARY BERNARD JR,MARSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486852,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SOPHIE K,EDWARDS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486850,,40,Judgment lien,HS FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-IRA,THORNTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486836,,40,Judgment lien,JEFFERSON CAPITAL SYSTEMS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GLORIA J,SMITH,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486831,,40,Judgment lien,"CAPITAL ONE, N.A., SUCCESSOR BY MERGER TO DISCOVER BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIMOTHY,DONOVAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486830,,40,Judgment lien,CASABLANCA BAYVIEW LLC / THE WAVE APARTMENTS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE LUIS,MARRERO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486824,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-UNKNOWN PARTY IN,POSSESSION,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486823,,40,Judgment lien,2019-1 IH BORROWER LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RIGOBERTO ARREBATO SR,ALFONSO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486812,,40,Judgment lien,"SECURITY CREDIT SERVICES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEVIN,VADEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486803,,40,Judgment lien,WATER MILL VILLAGE HOMEOWNERS ASSOCIATION INC.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HAYENIS,OLIVEROS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486799,,40,Judgment lien,"CAPITAL ONE, N.A. SUCCESSOR BY MERGER TO DISCOVER BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ABIGAIL,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486795,,40,Judgment lien,SOYSA INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AHMED,YOUSSEF,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486789,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES,BACKOFF,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486784,,40,Judgment lien,PATEL SURESH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NERIS RAYMOND,DELGADO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486781,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GLORIA,ELPHEAGE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486772,,40,Judgment lien,LAKEVIEW OAKS APARTMENTS / LVO COLLIER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHANDALIE,MORALES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486768,,40,Judgment lien,JOSEPH THOMAS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAMIREZ LORENA ELIZABETH,MONTANO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486762,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GUECOBA LATRICE,DOW,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486755,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YOLONDA,MCCORD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486754,,40,Judgment lien,MERCEDES BENZ VEHICLE TRUST,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JANESE,RUSS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486752,,40,Judgment lien,LAKEVIEW OAKS APARTMENTS / LVO COLLIER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAYMOND E JR,SCOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486751,,40,Judgment lien,"BANK OF AMERICA, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDRES JR,GONZALEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486749,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL ANTONIO,DAVIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486733,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MIGUEL,MARTINEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486728,,40,Judgment lien,"PORTFOLIO RECOVERY ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ELIJAH MULHUMMAND,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486711,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GEORGE LEROY,ANDERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486710,,40,Judgment lien,DIRECT GENERAL INSURANCE COMPANY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ELIJAH MULHUMMAND,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486707,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARBEL,DAMOUNI,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486702,,40,Judgment lien,"PORTFOLIO RECOVERY ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NATALIE,HINSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486696,,40,Judgment lien,"BIG BEND LA, LLC DBA THE WHITT",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SABER,SIDDIG,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486695,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LAMESHIA SONIKA,BARR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486688,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARIAH LASASHA,SIMMONS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486660,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALFRED ELLIS,FIELDS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486652,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL PATRICK,BENSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486650,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KIM THANH NGUYEN,PHAM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486636,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHN KADE,PEACOCK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486524,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEON CARLOS,DIEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486504,,40,Judgment lien,VALRICO STATION APARTMENT HOMES / WRH VALRICO STATION LLLP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YOLENE,BAZELAIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486501,,40,Judgment lien,MIDLAND CREDIT MANAGEMENT INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUAN,MUSIBAY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486500,,40,Judgment lien,TD BANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRYAN,STERN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486491,,40,Judgment lien,"GREY BULL RESCUE, LLC / GREY BULL RESCUE-FOUNDATION CORP. / JPJ CONSULTING INTERNATIONAL, LLC / STERN BRYAN",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SUZET,HERNANDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486490,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KANISHA TRIBRIEL SNODEY,AKA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486485,,40,Judgment lien,LAKEWOOD POINTE LTD / SAS LAKEWOOD POINTE MANAGERS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSA HELEN,VALDES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486482,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DESIREE,LAMBERT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486480,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA,GUDEMAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486478,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RASHAD,STUBBINS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486476,,40,Judgment lien,CR GRAND RESERVE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DEVON,BOYD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486471,,40,Judgment lien,DECKER JOSHUA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHELLE,MOORE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486465,,40,Judgment lien,"NAVEEN GOYAL, TRUSTEE VINITA GOYAL, TRUSTEE OF THE GOYAL FAMILY TRUST U/T/D/ 6/26/20",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DENNIS EDWARD,BRYANT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486444,,40,Judgment lien,HARRIS LOVETT FITZGERALD JR,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TORRES IRIS V,TORRES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486433,,40,Judgment lien,CREDIT ACCEPTANCE CORP.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RASHEEN COLIN,CASTELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486423,,40,Judgment lien,MOCHA MANAGEMENT LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID,PERKINS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486418,,40,Judgment lien,JEFFERSON CAPITAL SYSTEMS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-IRIS R,SCHAEDEL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486409,,40,Judgment lien,"CAPITAL ONE, N.A.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID,HARDY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486399,,40,Judgment lien,"1918 PLANTATION KEY OWNER, LLC DBA SKYE RESERVE",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUIS BETANCOURTH,ARIAS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486397,,40,Judgment lien,"SUNSTONE TAMPA II, LLC DBA VIRIDIAN",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANNE RUSCITTI,LISA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486362,,40,Judgment lien,"LAKEVIEW LOAN SERVICING, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REGINALD FITZGERALD,WILSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486355,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ETHAN,VALLENILLA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486350,,40,Judgment lien,2018-2 IH BORROWER LP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSA HELEN,VALDES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486340,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JONATHAN LEON,TEARTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486333,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHNNY JUNIOR,MORENO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486321,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT EDWARD,LULA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486317,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JERRY DENARD,ROBINSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486299,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIMOTHY SHAWN,PARKEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486288,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KATHY LYNN,NICHOLS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486287,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARLIO BAZAN,RICHARDSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486276,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486274,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486272,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486268,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WAYNE LAMAR,SANDERS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486266,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE GILBERTO,OCASIO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486264,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUTRELL DEMETRICE,WASHINGTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486255,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUTRELL DEMETRICE,WASHINGTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486238,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-QUENTYN,MILLER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486235,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMANUEL,JACKSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486232,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KENNETH ALLEN,HOUGH-MORRIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486222,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL ANTHONY JR,JOSEPH,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486214,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRETT DAVID,LANDY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486203,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CASSANDRA ELOUISE,JACKSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486160,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BLAKE EDWARD,WEIR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486155,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ULRICK,EDMOND,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486122,,40,Judgment lien,"3U SERVICES LLC / BAKER BROS PROPERTIES, LLC. / EDMOND HENRIQUEZ SHIRLEY / EDMOND URLICK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CINDY MICHELLE,LAMOUREUX,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486108,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ERNEST LEE,JORDAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486105,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOEL,SOTO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486088,,40,Judgment lien,"NORTH STAR LEASING, A DIVISION OF PEOPLES BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-UTRERA LAZARO,SANTANA-,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486083,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NATOYA KERRY-ANN,MCGROWDER-JONES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486070,,40,Judgment lien,"PARK POINTE APARTMENTS, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOUVON,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486056,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PATRICIA,MOSSO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486055,,40,Judgment lien,SANTOS MIKE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEONA CATHERINE,KINDER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486049,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GILBERTO,PEDROZA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486041,,40,Judgment lien,BARCLAYS BANK DELAWARE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BLAKE EDWARD,WEIR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486040,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DARREN,IRWIN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486038,,40,Judgment lien,"BEACON ROOFING SUPPLY / BEACON SALES ACQUISITION, INC. / QXO",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SABINA,RAYMOND,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486034,,40,Judgment lien,CIG FINANCIAL LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SANTIAGO,M.,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486030,,40,Judgment lien,"U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION, AS TRUSTEE, AS SUCCESSOR IN INTEREST TO U.S. BANK NAT",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RUIZ,BOURZAC,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486001,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEONA CATHERINE,KINDER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485998,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KATHERINE,CARROLL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485994,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GAIL,PETROVICH,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485989,,40,Judgment lien,"CARRINGTON MORTGAGE SERVICES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BUILDING PRODUCTS,BEACON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485987,,40,Judgment lien,"BEACON BUILDING PRODUCTS / BEACON SALES ACQUISITION, INC. / QXO",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES,HARRISON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485986,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOUVON,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485978,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHRISTOPHER MARK,HURLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485970,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEDNAR,DESIR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485963,,40,Judgment lien,"NEWREZ, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MONTI RAY,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485960,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LORRAINE,FABISZAK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485955,,40,Judgment lien,LOANDEPOT.COM LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WAYNE HARRIMAN,WOODALL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485943,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GREGORY LEON,HARRIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485935,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DALMAU GADDIEL,ALEJANDRO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485932,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHANTEL NICOLE,ALOMAR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485929,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LARRY CORNELLIUS JR,JONES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485925,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANSHANTINIA MARQUISA,BARNES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485919,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MALYK SYNCERIE LLOYD,BEARD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485909,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GERARD,EDWARDS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485906,,40,Judgment lien,JORDEN CAPITAL GROUP LLC / JORDEN CRAIG,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MODINA,REVELS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485904,,40,Judgment lien,DIETZE MICHAEL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMMET EUGENE SR,BUNKLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485903,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MYRELL NINDO,EGGLESTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485901,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MODINA,REVELS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485900,,40,Judgment lien,DIETZE MICHAEL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REMIGIO III,BAERGA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485891,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RYAN LAWRENCE,CAPATOSTO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485864,,40,Judgment lien,OPPENHEIMER & CO INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JONES ERIN,MCWHORTER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485817,,40,Judgment lien,"SOUTH NEIGHBORHOOD ASSOCIATION, INC.",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARSHA ROCELLE,LEWIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485665,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OMARIA KELI,HICKMAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485650,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIFFANY LASHA,BARGERON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485644,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ADOLFO M,BARRERA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485640,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FRANCES,MUSTAPHA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485637,,40,Judgment lien,LVNV FUNDING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HORACE RENFORD,DAVIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485631,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES F,DARNER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485616,,40,Judgment lien,CAPITAL ONE N.A.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FONSECA YUDENIS,ALONSO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485613,,40,Judgment lien,COMPTON PLACE APARTMENTS / COMPTON PLACE ASSOCIATES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEXANDER,ALEXANDER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485611,,40,Judgment lien,1918 PLANTATION KEY OWNER LLC / SKYE RESERVE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KATHERYNE,TAMNEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485589,,40,Judgment lien,PARK AT LAKE MAGDALENE MO OWNER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAMAYNE,SPENCER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485585,,40,Judgment lien,AMERICAN EXPRESS NATIONAL BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRITTANY PAIGE,HILL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485563,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES CAPRI,DAVIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485554,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMUEL EDWARD IV,NICASTRO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485539,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES CAPRI,DAVIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485538,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDREEA LIANN,GARRETT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485527,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VERONICA,RIVERA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485479,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TRACY NICOLE,REYES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485470,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUAN MIGUEL,HERNANDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485469,,40,Judgment lien,SURUJBALI DESMOND,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIMOTHY WILLIAM,SIDAM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485465,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA JAMES,SWACK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485463,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUCINA DENISE MARIE,GORE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485450,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMERON DVAUGHNTE,ANCRUM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485443,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JHNAE ULYSSESA,SIMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485426,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARDONA HERVIN DAYAN,ALZATE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485391,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OLIVER MANUEL,MENDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485387,,40,Judgment lien,LAKEVIEW LOAN SERVICING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOPEZ VICENTE,JIMENEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485277,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NIKKOS OLAJIDES,HAMLETT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485276,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID EDWARD,HOLBROOK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485275,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DOMINIQUE MICHELLE,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485274,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARCIA REYNALDO,LABORDE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485273,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUIZA,ILJAZI,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485272,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARL MANSON,PENNINGTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485271,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LONNELL JAHLEEL,BYARD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485268,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILFREDO,NAVEDO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485267,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FLECHAS NELSON,FLECHAS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485266,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUSTIN ROBERT,FALASCA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485265,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL JOHN,FERRELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485264,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSEPH ANTWAN,FUSSELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485263,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GUTIERREZ JORGE LUIS,PENA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485262,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALONZO CURTIS JR,BECKWITH,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485261,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TAHANA PIVAR,PARKER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485257,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALENA ELIZABETH,SCOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485256,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JERMAINE LOTHARIO,SIGLER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485255,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONIVAN BAUTISTA,DAGAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485254,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICHOLAS GERALD,ELLIOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485253,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DELANTE LAMONT,ENNALS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485252,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ISRAEL MENDOZA,MENDOZA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485250,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AAJAH ATEVA,SMITH,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485249,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDREW CHRISTOPHER,MCADAM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485247,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JACQUELINE,ORELLANA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485246,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WALTER DOLAN,ARMSTRONG,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485244,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICOLE RENE,STARBUCK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485243,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA CHASE,GOSSAGE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485241,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STEVEN,ACEVEDO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485240,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MOBIN ARUVIKUZHIYIL,ABRAHAM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485239,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALFRED G,SPENCE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485238,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PIERCE MUNROE,SCHOFIELD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485237,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILLIAM CHARLES,PATRICK,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485235,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LIONEL LEVIN III,LEONARD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485233,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PIERCE MUNROE,SCHOFIELD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485232,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JADE MARIE,GODDARD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485231,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WALTER DOLAN,ARMSTRONG,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485230,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OROZCO JUAN,SALEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485229,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SCHULER JOSEPH,SCHARES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485228,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ELIAN OMAR,GONZALEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485227,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHN FRANKLIN,AMERMAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485226,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REBECCA LYNN,STAFFORD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485224,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ESAU,GARCIA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485222,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILLIAM MICHEAL III,SIEMON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485221,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JONATHAN,GONZALEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485220,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANKOR,GUTIERREZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485219,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JULIO C,ALPIZAR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485218,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL ANTONIO,GRIER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485217,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NAELIN MARRIE,GERMOSEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485216,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ERIC,SCHLOEMER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485210,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMPBELL AZARIOUS TRAVON,SPRINGER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485209,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMPBELL AZARIOUS TRAVON,SPRINGER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485208,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VEINTIMILLA CARLOS NICKOLY,CORONEL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485207,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAGOITIA REGULO,CALIXTRO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485206,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JIMENEZ JORGE,DIAZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485205,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LA CRUZ GARCIA BYRON ALEXANDER,DE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485204,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NYEISHA DELORIS,WILSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485203,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRENT ANTUAN,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485202,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAMENON RESHARD,HUGHES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485201,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSHEA PIERRE,BROWN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485200,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY NUNES,FERNANDES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485199,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSHEA PIERRE,BROWN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485197,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY NUNES,FERNANDES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485196,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GABRYELLA LUREMMY,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485195,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NALDY,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485194,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KELLI NICOLE,COHEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485193,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAGOITIA REGULO,CALIXTRO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485192,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID,SANTIAGO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485191,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEXANDRIA JONE,CONWAY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485190,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEVIS THADDEUS,GORDAN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485189,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT KYLE,SWANN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485188,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONDRE,HARDY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485187,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KENNEDY ANGELICA MARIE,HARRIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485186,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUSTIN EDWIN,BEYEA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485185,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHAUNCEY ALVOID,KENNON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485184,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASMA,ANDERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485183,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALFONSO JR,CRUZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485182,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-UBALDO SHANE IV,ROSELL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485181,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL E,LIPSETT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485180,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANIEL,HERNANDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485178,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NAELIN MARRIE,GERMOSEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485177,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMPBELL AZARIOUS TRAVON,SPRINGER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485176,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BASILIO ARMANDO,GRANDE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485175,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LIZBETH,SILVALEAL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485174,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TEVARYO LA'JAMES,HAYES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485173,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMARA ALEXANDRIA,SHARPE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485172,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT DONTAY,MCCALLUM,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485171,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ORTEGA ARIASNELIS,MACHADO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485170,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAIMES PETER PAUL,FLORES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485169,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PENA JOHN,BAXCAJAY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485167,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASMI,PACHECO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485166,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GUZMAN LUIS ENRIQUE,PARRA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485165,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ADAM P,KOCHER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485124,,40,Judgment lien,GANGAM KEERTHI / REAL PROPERTY MANAGEMENT TAMPA ST PETE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TRACY,MORRISON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485121,,40,Judgment lien,CODA JEFFERY L,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-J A,DIAZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485120,,40,Judgment lien,DEUTSCHE BANK NATIONAL TRUST COMPANY TRU / HOME EQUITY MORTGAGE LOAN ASSET BACKED TRUST,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEVIN,HARVIS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485119,,40,Judgment lien,ZIGGAMAN ZIGGY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANGELA,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485115,,40,Judgment lien,EUTHENIA REAL ESTATE INVESTMENT LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NORBERTO,HERNANDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485109,,40,Judgment lien,LIRIANO TORIBIO,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GLENN,HUFF,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485106,,40,Judgment lien,COMFORT HOMES OF TAMPA INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LAKISHA,WILLIAMS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485101,,40,Judgment lien,ALLEN APRIL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JESENIA,KEARSE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485092,,40,Judgment lien,COLLEGE TOWN COMMUNITIES,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VENSON RAEKWON,BROWN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485043,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REGIONAL INSURANCE COMPANY,BERKLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485023,,40,Judgment lien,CLIFFS TRUCKING INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASON LEN,LUMLEY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485019,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRIAN,KELLY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485018,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VANESHA LAVONNE,JONES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485012,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KHALIF MAUREYO,HECTOR,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485004,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRIAN,KELLY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484999,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TQUANA,MATTHEWS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484984,,40,Judgment lien,741 PROVIDENCE TRACE CIRCLE FL OWNER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEITH DAVID,HAYS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484983,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CELYMAR,ORTIZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484982,,40,Judgment lien,741 PROVIDENCE TRACE CIRCLE (FL) OWNER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANGIE S,HURTADO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484978,,40,Judgment lien,METROPOLITAN LIFE INSURANCE COMPANY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-IYSHUNTI,SCOTT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484974,,40,Judgment lien,BMF V FL CROSSTOWN LLC / BRIDGES AT CROSSTOWN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YUDEISY,MUNOZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484969,,40,Judgment lien,FRENCH QUARTER APARTMENTS / FRENCH QUARTER INVESTORS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STATE,FLORIDA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484967,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ARMANDO,MARTINEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484965,,40,Judgment lien,SWEET LIVING INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIFFANY A,MARIN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484964,,40,Judgment lien,OAKS AT RIVERVIEW LP / THE OAKS AT RIVERVIEW,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY,DRAPER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484962,,40,Judgment lien,SYNCHRONY BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROY KENNETH,WALTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484959,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAUNTICE,WALLACE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484958,,40,Judgment lien,DCD LINEBAUGH LLC / PARK PLACE APARTMENTS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROY KENNETH,WALTON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484955,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES,HANNESSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484954,,40,Judgment lien,"CKS PRIME INVESTMENTS, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ONE N.A.,CAPITAL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484952,,40,Judgment lien,CAPITAL ONE N.A. / DISCOVER BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARK,JOHNSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484951,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AMBER,SEYS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484949,,40,Judgment lien,CAPITAL ONE N.A. / DISCOVER BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CASTRO MARIELA,MURILLO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484946,,40,Judgment lien,CROSSWYNDE / CROSSWYNDE OWNER FL LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PAMELA MELISSA,GARDNER,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484943,,40,Judgment lien,AUTOVEST FINANCIAL SERVICES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMILIANO JR,HEREDIA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484941,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TEANA S,ALLEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484938,,40,Judgment lien,AUTOVEST FINANCIAL SERVICES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES BERNARD,JONES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484936,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZAKEVYA N,GIBSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484932,,40,Judgment lien,METRO 510 / SP TWO LTD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JEREMY JORDON,SHANKS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484931,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRITTANY S.,DICKENS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484929,,40,Judgment lien,CROSSWYNDE / CROSSWYNDE OWNER FL LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARISOL,ALVAREZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484928,,40,Judgment lien,BANK OF AMERICA NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KANIESHA D,FORD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484926,,40,Judgment lien,CAPITAL ONE N A,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARY,SPARROW,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484918,,40,Judgment lien,"PORTFOLIO RECOVERY ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ABDALKARIM,HIJAZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484915,,40,Judgment lien,CAPITAL ONE N.A.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMILIO JOSE,ZAPATA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484914,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAVIER E BOADA,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484912,,40,Judgment lien,VELOCITY INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES MARLON,BARBARY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484903,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANNA,CLASS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484902,,40,Judgment lien,SYNCHRONY BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SOPHELIA,MOORE,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484901,,40,Judgment lien,CAMDEN VISCONTI / FUND TUSCANY RIDGE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ABIGAIL YAMILETH,ZELAYA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484897,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID ANTHONY,PLACENSIO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484888,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CLAUDIA,HERNANDEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484887,,40,Judgment lien,JEFFERSON CAPITAL SYSTEMS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GERALDO,SANTIAGO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484884,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEMAN SHAINE,SANTANA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484883,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RICKY,SANCHEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484876,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUAN,CRESPO,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484873,,40,Judgment lien,VELEZ FRANKLYN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHANTEL MARIE,DROLL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484872,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICOLE,TORT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484862,,40,Judgment lien,KAUR GURPREET / VIRDY RUPINDER SINGH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HAMZA SAMIR,ELALAMI,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484857,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RICARDO,AVILES,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484853,,40,Judgment lien,RESURGENT RECEIVABLES LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NIROBIEY,JAFRI,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484849,,40,Judgment lien,CREDIT ACCEPTANCE CORP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LINDRICIA RENEE LYNICE,SANDERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484836,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE ANTONIO MARCO,SUAREZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484829,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PETER JORDAN,GUPTILL,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484822,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAUL,RODRIGUEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484815,,40,Judgment lien,RIISAGER LAXIMAR,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DELVECCHIO BASHON,GILLIARD,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484810,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL BRIAN,GREEN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484803,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZION RASHRAD,BROWN,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484798,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BEATRIZ,SANCHEZ,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484796,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FORT SIDNEY PIERRE,SAINT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484791,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FORT SIDNEY PIERRE,SAINT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484788,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MINA,BRICELAND,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484781,,40,Judgment lien,SIERRA PALM PLACE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIANNA JOYLISA,GENT,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026484776,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ALINA CARMEN,LORIO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-23,2026498222,,40,Judgment lien,ASCENDANT COMMERCIAL INSURANCE INC / MARIOS AIR CONDITIONING AND HEATING INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JILL D,EPPERSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-23,2026498155,,40,Judgment lien,CITIBANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 FERNANDEZ WILSON ALFREDO,ALVARADO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-23,2026498149,,40,Judgment lien,MERCURY INDEMNITY COMPANY OF AMERICA / PIATT MICHAEL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -4091,7 +3750,7 @@ ERIC C,NASH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026493097,,40,Judgme
 KEVIN,NEWTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026493096,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 GLADYS,INSUA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026493064,,40,Judgment lien,MIDLAND CREDDIT MANAGEMENT INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 NINA,SANDOVAL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026493006,,40,Judgment lien,JEFFERSON CAPITAL SYSTEMS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASMAR,LOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026492879,,40,Judgment lien,JKB 87 ENTERPRISES LLC / SERIES 1 OF OXFORD INSURANCE COMPANY NCLLC ASO / BENJAMIN AKHEEN IRA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JASMAR,LOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026492879,,40,Judgment lien,BENJAMIN AKHEEN IRA / JKB 87 ENTERPRISES LLC / SERIES 1 OF OXFORD INSURANCE COMPANY NCLLC ASO,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 AMBER LEE,WATKINS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026492809,,40,Judgment lien,LINDER INDUSTRIAL MACHINERY CO,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MORGAN,NELSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026492780,,40,Judgment lien,BMO HARRIS BANK NA / MOUNTAIN STATES COMMERCIAL COLLECTIONS INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DYNASTY,WRIGHT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-21,2026492738,,40,Judgment lien,JPMORGAN CHASE BANK NA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -4522,7 +4181,7 @@ JOSEPH S,LOPEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026489065,,40,Jud
 JAMES,CURRY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026489054,,40,Judgment lien,BEACON SALES ACQUISITION INC / QXO,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ,RE-BATH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488998,,40,Judgment lien,AMPERSAND / NATIONAL CABLE COMMUNICATIONS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 TIMOTHY,VOGEL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488945,,40,Judgment lien,SUNCOAST CREDIT UNION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES RICHARD ESTATE,WARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488900,0.0,40,Judgment lien,WARD JAMES RICHARD ESTATE / ESTATE OF J RICHARD WARD / WARD JAMES R ESTATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
+JAMES R ESTATE,WARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488900,0.0,40,Judgment lien,ESTATE OF J RICHARD WARD / WARD JAMES R ESTATE / WARD JAMES RICHARD ESTATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 BRENTON O,BUDHOO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488891,,40,Judgment lien,SUNCOAST CREDIT UNION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SAMUEL,BILLIPS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488790,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ADAM,GARCIA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488788,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -4739,227 +4398,6 @@ ALFRED ELLIS,FIELDS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026487083,,4
 MICHAEL PATRICK,BENSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026487082,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 KIM THANH NGUYEN,PHAM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026487080,,40,Judgment lien,FLORIDA STATE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ROSA HELEN,VALDES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026487079,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRIAN D,TELLINGHUISEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486827,,40,Judgment lien,BANJERS HEALTHCARE GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LAMEDA EFRAIN E,MARTINEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486675,,40,Judgment lien,BANKERS HEALTHCARE GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REGINALD FITZGERALD,WILSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486595,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSA HELEN,VALDES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486592,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JONATHAN LEON,TEARTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486590,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHNNY JUNIOR,MORENO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486589,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT EDWARD,LULA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486587,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JERRY DENARD,ROBINSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486584,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIMOTHY SHAWN,PARKEY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486582,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KATHY LYNN,NICHOLS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486574,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARLIO BAZAN,RICHARDSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486571,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486568,,40,Judgment lien,CITY OF TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486566,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZANE,LOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486565,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE GILBERTO,OCASIO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486564,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUTRELL DEMETRICE,WASHINGTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486562,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUTRELL DEMETRICE,WASHINGTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486552,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-QUENTYN,MILLER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486551,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMANUEL,JACKSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486550,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MORRIS KENNETH ALLEN,HOUGH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486549,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL ANTHONY JR,JOSEPH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486547,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRETT DAVID,LANDY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486546,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CASSANDRA ELOUISE,JACKSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486545,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BLAKE EDWARD,WEIR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486544,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOUVON,WILLIAMS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486542,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WAYNE LAMAR,SANDERS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486541,,40,Judgment lien,CITY OF TAMPA / STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SANCHEZ JOSE ARMANDO,SANCHEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486281,,40,Judgment lien,NEXTGEAR CAPTIAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEONA CATHERINE,KINDER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486198,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEONA CATHERINE,KINDER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486195,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHRISTOPHER MARK,HURLEY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486194,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LARRY CORNELLIUS JR,JONES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486193,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REMIGIO III,BAERGA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486192,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-UTRERA LAZARO,SANTANA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486190,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CINDY MICHELLE,LAMOUREUX,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486189,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ERNEST LEE,JORDAN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486188,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOUVON,WILLIAMS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486186,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BLAKE EDWARD,WEIR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486184,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MONTI RAY,WILLIAMS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486182,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WAYNE HARRIMAN,WOODALL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486181,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GREGORY LEON,HARRIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486180,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DALMAU GADDIEL,ALEJANDRO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486179,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHANTEL NICOLE,ALOMAR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486178,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIFFANY LASHA,BARGERON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486177,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANSHANTINIA MARQUISA,BARNES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486176,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MALYK SYNCERIE LLOYD,BEARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486175,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMMET EUGENE SR,BUNKLEY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486174,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MYRELL NINDO,EGGLESTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486173,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARSHA ROCELLE,LEWIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486172,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OMARIA KELI,HICKMAN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486171,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HORACE RENFORD,DAVIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486170,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRITTANY PAIGE,HILL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486169,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES CAPRI,DAVIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486168,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMUEL EDWARD IV,NICASTRO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486167,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES CAPRI,DAVIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486165,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDREEA LIANN,GARRETT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486164,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VERONICA,RIVERA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026486159,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PAUL,GODIN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485922,,40,Judgment lien,HS FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EZEKIEL,HENSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485887,,40,Judgment lien,FIRST ELECTRIC BANK,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZION RASHRAD,BROWN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485856,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VENSON RAEKWON,BROWN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485854,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GUZMAN LUIS ENRIQUE,PARRA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485851,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOPEZ VICENTE,JIMENEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485849,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASON LEN,LUMLEY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485844,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRIAN,KELLY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485843,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VANESHA LAVONNE,JONES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485842,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KHALIF MAUREYO,HECTOR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485841,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHELE,KOWALSKI,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485840,,40,Judgment lien,VELOCITY INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRIAN,KELLY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485839,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NIKKOS OLAJIDES,HAMLETT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485835,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DOMINIQUE MICHELLE,JOHNSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485834,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARCIA REYNALDO,LABORDE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485833,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EDWARD,KRUCK,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485832,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROY KENNETH,WALTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485831,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROY KENNETH,WALTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485830,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMILIANO JR,HEREDIA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485829,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES BERNARD,JONES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485828,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JEREMY JORDON,SHANKS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485825,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUIZA,ILJAZI,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485823,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARL MANSON,PENNINGTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485822,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LONNELL JAHLEEL,BYARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485820,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILFREDO JR,NAVEDO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485819,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JASMI,PACHECO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485818,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FLECHAS NELSON,FLECHAS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485815,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL JOHN,FERRELL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485812,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSEPH A,SMITH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485811,,40,Judgment lien,VELOCITY INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUSTIN ROBERT,FALASCA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485810,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSEPH ANTWAN,FUSSELL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485809,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-EMILIO JOSE,ZAPATA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485808,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHN,BAXCAJAY-PENA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485806,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GUTIERREZ JORGE LUIS,PENA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485804,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALONZO CURTIS JR,BECKWITH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485802,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES MARLON,BARBARY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485801,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ABIGAIL YAMILETH,ZELAYA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485800,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TAHANA PIVAR,PARKER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485799,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID ANTHONY,PLACENSIO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485797,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEMAN SHAINE,SANTANA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485796,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GERALDO,SANTIAGO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485795,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RICKY,SANCHEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485794,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALENA ELIZABETH,SCOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485793,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JERMAINE LOTHARIO,SIGLER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485792,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONIVAN BAUTISTA,DAGAN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485790,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHANTEL MARIE,DROLL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485789,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICHOLAS GERALD,ELLIOTT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485788,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HAMZA SAMIR,ELALAMI,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485787,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ORTEGA ARIASNELIS,MACHADO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485786,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DELANTE LAMONT,ENNALS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485782,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MENDOZA ISRAEL,MENDOZA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485780,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AAJAH ATEVA,SMITH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485774,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDREW CHRISTOPHER,MCADAM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485773,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JACQUELINE,ORELLANA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485771,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT DONTAY,MCCALLUM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485769,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LINDRICIA RENEE LYNICE,SANDERSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485768,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MITCHELL,MORRISON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485767,,40,Judgment lien,FIRST PORTFOLIO VENTURES II LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE ANTONIO MARCO,SUAREZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485765,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PETER JORDAN,GUPTILL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485764,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL BRIAN,GREEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485763,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DELVECCHIO BASHON,GILLIARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485760,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FATIMA,LOWE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485759,,40,Judgment lien,KAPITUS SERVICING INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WALTER DOLAN,ARMSTRONG,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485758,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BEATRIZ,SANCHEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485757,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FORT SIDNEY PIERRE,SAINT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485755,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FORT SIDNEY PIERRE,SAINT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485752,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICOLE RENE,STARBUCK,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485751,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA CHASE,GOSSAGE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485750,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMARA ALEXANDRIA,SHARPE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485749,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIANNA JOYLISA,GENT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485748,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PIERCE MUNROE,SCHOFIELD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485746,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILLIAM CHARLES,PATRICK,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485743,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TEVARYO LA'JAMES,HAYES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485742,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LIONEL LEVIN 3,LEONARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485740,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PIERCE MUNROE,SCHOFIELD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485738,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JADE MARIE,GODDARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485734,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WALTER DOLAN,ARMSTRONG,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485732,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OROZCO JUAN,SALEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485731,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LIZBETH,SILVALEAL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485730,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SCHULER JOSEPH,SCHARES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485729,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ELIAN OMAR,GONZALEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485728,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHN FRANKLIN,AMERMAN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485727,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REBECCA LYNN,STAFFORD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485726,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BASILIO ARMANDO,GRANDE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485722,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ESAU,GARCIA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485721,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-3 WILLIAM MICHEAL,SIEMON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485719,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JONATHAN,GONZALEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485718,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMPBELL AZARIOUS TRAVON,SPRINGER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485715,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANKOR,GUTIERREZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485714,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JULIO C,ALPIZAR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485713,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL ANTONIO,GRIER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485712,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NAELIN MARRIE,GERMOSEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485708,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NAELIN MARRIE,GERMOSEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485707,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ERIC,SCHLOEMER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485704,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AZARIOUS TRAVON,SPRINGER-CAMPBELL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485703,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AZARIOUS TRAVON,SPRINGER-CAMPBELL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485702,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANIEL,HERNANDEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485701,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VEINTIMILLA CARLOS NICKOLY,CORONEL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485697,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAGOITIA REGULO,CALIXTRO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485696,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JIMENEZ JORGE,DIAZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485695,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LA CRUZ GARCIA BYRON ALEXANDER,DE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485694,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NYEISHA DELORIS,WILSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485693,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL E,LIPSETT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485692,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRENT ANTUAN,JOHNSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485690,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAMENON RESHARD,HUGHES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485689,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSHEA PIERRE,BROWN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485688,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY NUNES,FERNANDES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485687,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSHEA PIERRE,BROWN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485686,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY NUNES,FERNANDES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485685,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GABRYELLA LUREMMY,RODRIGUEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485682,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NALDY,RODRIGUEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485681,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KELLI NICOLE,COHEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485680,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALFONSO JR,CRUZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485679,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAGOITIA REGULO,CALIXTRO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485678,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEXANDRIA JONE,CONWAY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485677,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TRACY NICOLE,REYES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485673,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TIMOTHY WILLIAM,SIDAM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485672,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA JAMES,SWACK,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485671,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUCINA DENISE MARIE,GORE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485669,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAMERON DVAUGHNTE,ANCRUM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485668,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JHNAE ULYSSESA,SIMS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485664,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARDONA HERVIN DAYAN,ALZATE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485663,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID,SANTIAGO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485661,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KEVIS THADDEUS,GORDAN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485660,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT KYLE,SWANN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485659,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONDRE,HARDY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485658,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KENNEDY ANGELICA-MARIE,HARRIS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485657,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JUSTIN EDWIN,BEYEA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485654,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHAUNCEY ALVOID,KENNON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485652,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GEORGANNE,NIGRO,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485562,,40,Judgment lien,VELOCITY INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROSARIO,CHAVEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485543,,40,Judgment lien,DELACRUZ GEORGINA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANTHONY,HAYLES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485516,,40,Judgment lien,VELOCITY INVESTMENTS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RONICA L,BROXTON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485453,,40,Judgment lien,RIVER HEIGHTS CAPITAL LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZION RASHRAD,BROWN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485085,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BILLY JACK,PETERSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485082,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PABLO,CRUZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485080,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WAYNE DEVONTE JAMAL,STORY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485076,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-IAN WINDSOR,GOSLING,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485075,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SCOTT ANTHONY,ADKINS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485074,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMY AHMAD,AMAR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485071,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DELVECCHIO BASHON,GILLIARD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485070,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BOBBY LEE,SEAY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485068,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BEATRIZ,SANCHEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485067,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL JOSEPH JR,ALLEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485065,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL JOSEPH JR,ALLEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485064,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FORT SIDNEY PIERRE,SAINT,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485062,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARCIA FERNANDO ERIK,MONTER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485061,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICOLAAS DANIEL,MONROE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485058,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LICEA LEONEL,SANCHEZ,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485057,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANIEL JESUS,PAVON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485055,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANNY PATRICK,POWERS,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485054,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAMES ALLEN JR,SPOTFORD,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485052,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LILY PEYTON,STRAYER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485050,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JESSE JOHN,SOBOLESKY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485048,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JESSE JOHN,SOBOLESKY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485047,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONTRELL SYLVESTER,SMITH,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485045,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAROD BRONSON,GAY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485040,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSHUA ROBERT,ANTONELLI,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485039,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GABRIEL TRE-QUAN,GRAY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485038,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KENNY ANTHONY,GRAHAM,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485036,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NICHOLAS CODY,POTTER,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485034,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RILEY LYNN III,HOLMES,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485032,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT PATRICK,LEMKE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485031,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-AALYHIAI JKEITHIA LOUQUESTIA,SEALEY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485029,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALEXANDER MICHAEL,AIRHART,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485028,,40,Judgment lien,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 PETER-GAY,GILBERT,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-23,2026498102,,40,Judgment lien,GILBERT ERIC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CAROLINA MICHELLE,SANTIAGO-RIVERA,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-23,2026497972,,40,Judgment lien,STILES CHANDLER WESLEY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 PETER BALLARD PINTO,GUEDES,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-23,2026497678,,40,Judgment lien,SUBICK SARAH TOSHANI,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5084,41 +4522,6 @@ GREGORY KENDALL,MCNUTT,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-17,202648752
 JOSEPH ERIC,TROTTO,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-17,2026487510,,40,Judgment lien,CROTTS KAITLYN LEIGH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 GABRIEL ETHAN,STOKES,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-17,2026487473,,40,Judgment lien,STOKES LIDIA FAYE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SANCHEZ VERUZKA N,CARRUYO,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-17,2026487465,,40,Judgment lien,PERDOMO PEREIRA IYOENIER,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANDREW,BARNETT,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486684,,40,Judgment lien,BARNETT KRISTEN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TYRE A,ALEXANDER,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486646,,40,Judgment lien,HATLEY SHANIA J,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PEREZ ISAI,NARTINEZ,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486503,,40,Judgment lien,PERDOMO CINDY JASMINE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TREYON M,HANKERSON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486224,,40,Judgment lien,HANKERSON BRANDI S,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FLETCHER ISAIAH JR,WILLIAMS,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486216,,40,Judgment lien,OSMANSKI ALEXANDRIA ANN / STATE OF FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BRENDA,YACAVONE,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486215,,40,Judgment lien,YACAVONE ALECSANDER,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RUBEN JR,TORRES-LOPEZ,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486213,,40,Judgment lien,RODRIGUEZ SHADIRELYS / STATE OF FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MATHEW LUIS,RIVERA,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486209,,40,Judgment lien,STATE OF FLORIDA DEPARTMENT OF REVENUE / VASQUEZ SUAREZ ANNY NATALY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DARIUS D,HARRISON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486208,,40,Judgment lien,BOLDEN JASMINE SHANTREL / STATE OF FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARRETT STEPHEN,SHEPHERD,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486204,,40,Judgment lien,STATE OF FLORIDA DEPARTMENT OF REVENUE / WEBB BRITTNEY MARIE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RYAN M,MURPHY,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486202,,40,Judgment lien,MURPHY ALEXANDRIA M,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ARIELLE,MALONE,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486156,,40,Judgment lien,MALONE RYAN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARGARET ROSE,GROFF,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486110,,40,Judgment lien,GROFF CHARLES DARWIN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-WILLIAM H,MILLS,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486063,,40,Judgment lien,MILLS DOROTHY M,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LISTON JOSE JR,LEWIS,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486057,,40,Judgment lien,MCKINGLEY-LEWIS MARCIA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CRAIG ASHMAN,GORDON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486054,,40,Judgment lien,PEETE DEBORAH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HILDA OPORTA,ROBLES,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026486043,,40,Judgment lien,SILVERA ALEX,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-IBRAHIM,ALSHROUF,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485984,,40,Judgment lien,ALSHROUF GINA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JENNIFER,CHARLES,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485976,,40,Judgment lien,WHEELER LADARIUS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HERNANDEZ HERBERTH LUIS,TREJO,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485951,,40,Judgment lien,PASTRANA BUITRAGO SOFIA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ETHAN ANDREW PETER,JAMES,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485948,,40,Judgment lien,JAMES KIMBERLY MICHELLE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FOX PATRICIA,DURHAM,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485885,,40,Judgment lien,FOX STEPHEN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MAURICE,PICHETTE,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485648,,40,Judgment lien,DOUGHERTY DAVI J,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAUREECIO MARQUISE JOELAUNTAY,THORNTON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485526,,40,Judgment lien,STATE OF FLORIDA DEPARTMENT OF REVENUE / WHITE KIARA REENE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JEANETTE RAE,WILLIAMS,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485510,,40,Judgment lien,WILLIAMS JEANETTE RAE / WILLIAMS SHARON JEANETTE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ORTIZ ALINA ALEXANDRA,ALEJO,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485494,,40,Judgment lien,ALEJO ORTIZ ALINA ALEXANDRA / GARCIA ALINA ALEXANDRA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOHN,NELSON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485487,,40,Judgment lien,NELSON JOHN / NELSON MEGAN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-APOLLO XAVIER,CARDELL,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485476,,40,Judgment lien,CARDELL APOLLO XAVIER / MOBLEY MADISON MARIE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAWN ALLEN,RAMIREZ,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485472,,40,Judgment lien,PORTELLI HEATHER LUV / STATE OF FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DANIEL RAY,DELEON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485452,,40,Judgment lien,DELEON MELONY MARIE / STATE OF FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CASSANDRA,PENNELL,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026485162,,40,Judgment lien,PENNELL CASSANDRA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMANTHA DARQUITA,CALDWELL,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026484891,,40,Judgment lien,CALDWELL SAMANTHA DARQUITA / REID SAMANTHA DARQUITA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FRANCISCO FATIMA NICOL,TRINIDAD,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026484875,,40,Judgment lien,TRINIDAD FRANCISCO FATIMA NICOL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSEPH DAVID,HERNDON,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026484831,,40,Judgment lien,LEZCANO-DIAZ YURIVEL,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GABRIEL,MEAD,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-16,2026484801,,40,Judgment lien,MEAD ALICIA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 INVESTMENT FUNDING LLC,MT,,,,FL,,,,FL,,Lien,LN,2026-12-23,2026498340,,40,LLC / corp owner,MULLETS ALUMINUM PRODUCTS INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 WASTE TRANSFER LLC,A6,,,,FL,,,,FL,,Lien,LN,2026-12-23,2026497924,,40,LLC / corp owner,LARSON ENGINEERING INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 COURT VENTURE LLC,PALMS,,,,FL,,,,FL,,Lien,LN,2026-12-23,2026497562,,40,LLC / corp owner,TRUSTED BAY ROOFING LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5145,8 +4548,6 @@ PROPERTIES LLC,ILC,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487924,,40,LLC / corp own
 MECHANIC INDUSTRIES LLC,ELECTRO,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487769,,40,LLC / corp owner,GSIC II WESTCHASE LLC / MFREVF V WESTCHASE OWNER LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 & ASSOCIATES INC,DGH,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487448,,40,LLC / corp owner,U S A INTERNAL REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 14 LLC,AMG,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487027,,40,LLC / corp owner,PALMCRAFT CABINETS LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-14 LLC,AMG,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486102,,40,LLC / corp owner,MDA COLLECTIVE LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-3000 LLC,PREMIER,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026485667,,40,LLC / corp owner,WESTCHESTER MANOR CONDO ASSN INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SHUN DECD,LEE,,,,FL,,,,FL,,Probate,PRO,2026-12-23,2026498486,,40,Probate / estate,LEE SHUN DECD / LEE SHUN SR DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 JANET E PER REP,HARRISON,,,,FL,,,,FL,,Probate,PRO,2026-12-23,2026498439,,40,Probate / estate,HARRISON JANET E PER REP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MALINI PER REP,EDIRIWEERA,,,,FL,,,,FL,,Probate,PRO,2026-12-23,2026498232,,40,Probate / estate,EDIRIWEERA MALINI PER REP / EDIRIWEERA SWARNA MALINI PER REP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5359,64 +4760,6 @@ KLAUS DIETER,SCHUPPE,,,,FL,,,,FL,,Probate,PRO,2026-12-17,2026487588,,40,Probate 
 MARILYN SUSAN,BRAVO,,,,FL,,,,FL,,Probate,PRO,2026-12-17,2026487586,,40,Probate / estate,BRAVO MARILYN SUSAN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 LEOMI DECD,THOMPSON,,,,FL,,,,FL,,Probate,PRO,2026-12-17,2026487487,,40,Probate / estate,THOMPSON LEOMI DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CYNTHIA JOYCE DECD,FRAZE,,,,FL,,,,FL,,Probate,PRO,2026-12-17,2026487476,,40,Probate / estate,FRAZE CYNTHIA JOYCE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID JAMES JR DECD,WILSON,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486854,,40,Probate / estate,WILSON DAVID JAMES JR DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SCOTT DECD,ABBOTT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486785,,40,Probate / estate,ABBOTT SCOTT DECD / ABBOTT SCOTT E DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BARBARA D DECD,WAND,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486780,,40,Probate / estate,WAND BARBARA D DECD / WAND BARBARA DELL DECD / WAND BARBARA M DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SANDRA DECD,HARRELL,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486773,,40,Probate / estate,HARRELL SANDRA DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHAEL DURELL DECD,TAYLOR,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486761,,40,Probate / estate,TAYLOR MICHAEL DURELL DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MICHELE ROSE DECD,RUSSELL,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486743,,40,Probate / estate,RUSSELL MICHELE ROSE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RUTH LAVERNE DECD,STEVENS,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486739,,40,Probate / estate,STEVENS RUTH LAVERNE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RUTH LAVERNE DECD,STEVENS,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486731,,40,Probate / estate,STEVENS RUTH LAVERNE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KAYSAAN,HENRY,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486727,,40,Probate / estate,HENRY KAYSAAN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FUMERO JOSE DOMINGO DECD,GONZALEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486722,,40,Probate / estate,GONZALEZ FUMERO JOSE DOMINGO DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROGELIO DECD,PESSOA,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486704,,40,Probate / estate,PESSOA ROGELIO DECD / PESSOA ROGER W DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARLEY GRACE,DEMARTINO,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486691,,40,Probate / estate,DEMARTINO MARLEY GRACE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SANDRA J DECD,BLACKADAR,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486607,,40,Probate / estate,BLACKADAR SANDRA J DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KIMBERLY J DECD,ENGLERT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486596,,40,Probate / estate,ENGLERT KIMBERLY J DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAIME DECD,FERNANDEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486559,,40,Probate / estate,FERNANDEZ JAIME DECD / FERNANDEZ MALDONADO JAIME DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JAIME DECD,FERNANDEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486558,,40,Probate / estate,FERNANDEZ JAIME DECD / FERNANDEZ MALDONADO JAIME DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JACQUELINE PER REP,FERNANDEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486557,,40,Probate / estate,FERNANDEZ JACQUELINE PER REP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SANDRA J DECD,BLACKADAR,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486537,,40,Probate / estate,BLACKADAR SANDRA J DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LIMBERLY J DECD,ENGLERT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486532,,40,Probate / estate,ENGLERT LIMBERLY J DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STEVEN J,BRAZELTON,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486498,,40,Probate / estate,BRAZELTON STEVEN J,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RICARDO E JR,HERNANDEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486492,,40,Probate / estate,HERNANDEZ RICARDO E JR / HERNANDEZ RICARDO EDOLFO DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LYNN TODD DECD,SHEFFIELD,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486479,,40,Probate / estate,SHEFFIELD LYNN TODD DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RALPH E DECD,BRADLEY,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486475,,40,Probate / estate,BRADLEY RALPH E DECD / BRADLEY RALPH ERNEST DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KLAUS DIETER DECD,SCHUPPE,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486458,,40,Probate / estate,SCHUPPE KLAUS DIETER DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT JAMES,LOSURDO,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026486265,,40,Probate / estate,LOSURDO ROBERT JAMES,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MEGAN MARIE,CHEPELSKY,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485945,,40,Probate / estate,CHEPELSKY MEGAN MARIE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VIRGINIA DECD,HAWKINS,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485941,,40,Probate / estate,HAWKINS VIRGINIA DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CAROL ANN DECD,PITMAN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485930,,40,Probate / estate,PITMAN CAROL ANN DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOGAN CHRISTOPHER,DRAIN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485597,,40,Probate / estate,DRAIN LOGAN CHRISTOPHER,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RONALD K,CACCIATORE,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485578,,40,Probate / estate,CACCIATORE RONALD K,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-BETSY A,WICKER,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485577,,40,Probate / estate,WICKER BETSY A,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARLOS B,RANON,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485575,,40,Probate / estate,RANON CARLOS B / RANON CARLOS BENITO,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONNIE EUGENE,SHORT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485574,,40,Probate / estate,SHORT DONNIE EUGENE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHARON E,ESCOTT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485573,,40,Probate / estate,ESCOTT SHARON E / ESCOTT SHARON ELIZABETH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CARL E,FIELLAND,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485572,,40,Probate / estate,FIELLAND CARL E,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARTIN L DECD,ERNEST,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485571,,40,Probate / estate,ERNEST MARTIN L DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STEPHEN D PER REP,MARLOWE,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485555,,40,Probate / estate,MARLOWE STEPHEN D PER REP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT E SR,HUDSON,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485333,,40,Probate / estate,HUDSON ROBERT E SR,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DAVID WILLIAM DECD,CALDWELL,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485326,,40,Probate / estate,CALDWELL DAVID WILLIAM DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KRYSTAIN PER REP,GRIFFIN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026485016,,40,Probate / estate,GRIFFIN KRYSTAIN PER REP,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALONZO RAFAEL MIGUEL DECD,RODRIGUEZ,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484858,,40,Probate / estate,RODRIGUEZ ALONZO RAFAEL MIGUEL DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GERALD,RYAN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484855,,40,Probate / estate,RYAN GERALD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GERALD,RYAN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484843,,40,Probate / estate,RYAN GERALD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHARON E DECD,ESCOTT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484828,,40,Probate / estate,ESCOTT SHARON E DECD / ESCOTT SHARON ELIZABETH DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHARLES G DECD,HUET,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484825,,40,Probate / estate,HUET CHARLES G DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHARON E DECD,ESCOTT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484817,,40,Probate / estate,ESCOTT SHARON E DECD / ESCOTT SHARON ELIZABETH DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONNIE EUGENE,SHORT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484807,,40,Probate / estate,SHORT DONNIE EUGENE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DONNIE EUGENE DECD,SHORT,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484799,,40,Probate / estate,SHORT DONNIE EUGENE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARTIN DECD,ERNEST,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484792,,40,Probate / estate,ERNEST MARTIN DECD / ERNEST MARTIN L DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARTIN DECD,ERNEST,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484786,,40,Probate / estate,ERNEST MARTIN DECD / ERNEST MARTIN L DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ZAYDEN ANTHONY,BOSCO,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484784,,40,Probate / estate,BOSCO ZAYDEN ANTHONY,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STEPHAN A DECD,WARNER,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484779,,40,Probate / estate,WARNER STEPHAN A DECD / WARNER STEPHEN A DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JEWEL M DECD,RADER,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484777,,40,Probate / estate,RADER JEWEL M DECD / RADER JEWEL MARIE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAMBRAY LAVERN DECD,LEVY,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484774,,40,Probate / estate,LEVY SHAMBRAY LAVERN DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSEPH DECD,BONOMOLO,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484773,,40,Probate / estate,BONOMOLO JOSEPH DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REGINALD WAYNE DECD,BROWN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484771,,40,Probate / estate,BROWN REGINALD WAYNE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARY KATHERINE DECD,HICKOX,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484770,,40,Probate / estate,HICKOX MARY KATHERINE DECD,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAYMOND JR,SPRINGBORN,,,,FL,,,,FL,,Probate,PRO,2026-12-16,2026484768,,40,Probate / estate,SPRINGBORN RAYMOND JR,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 IH BORROWER LP,2017-1,,,,FL,,,,FL,,Release Lis Pendens,RELLP,2026-12-18,2026491725,,40,LLC / corp owner,SOUTH POINTE OF TAMPA HOA INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 6 PROPERTY FLORIDA LP,IH,,,,FL,,,,FL,,Release Lis Pendens,RELLP,2026-12-18,2026491719,,40,LLC / corp owner,SOUTH POINTE TAMPA HOA INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 EMILY,ACEVEDO,,,,FL,,,,FL,,Lis Pendens,LP,2026-12-23,2026498007,,35,Lis pendens | Civil lawsuit,MCCLANAHAN DIANA / WILLIAMS MICHAEL E / WILLIAMS-PALASTI SHARON L.,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5801,79 +5144,6 @@ KEVIN M,THOMAS,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487447,,30,,U S A INTERNAL RE
 JOHN E,BATOVSKY,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487446,,30,,U S A INTERNAL REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ALISON P,MITCHELL,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487445,,30,,U S A INTERNAL REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ELAINE S,SCHOTT,,,,FL,,,,FL,,Lien,LN,2026-12-17,2026487444,,30,,U S A INTERNAL REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FARM,STATE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486994,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,ALLSTATE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486993,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GENERAL,DIRECT,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486992,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,DAIRYLAND,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486991,,30,,ADVENT HEALTH RIVERVIEW / ADVENTHEALTH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486990,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUKE,COLMORGEN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486989,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-STEVEN,CASTILLO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486988,,30,,ADVENT HEALTH / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YADISLEIDY ARTEAGA,HERNANDEZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486987,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KALI,CAITO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486986,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAKINA,NAQVI,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486985,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-REBECCA,ALFONSO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486984,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-CHAROLETTE,GRIFFEN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486983,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANIYA,HANDFORD,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486982,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KRYSTOFA,GOMEZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486981,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SHAUNA,FISHER,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486980,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ABNER,CRUZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486979,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JOSE,MATEO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486978,,30,,ADVENT HEALTH,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MOHAMMED,ALDARRAJI,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486977,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TYKIDRA,POWELL,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486976,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SAMANTHA,JIMENEZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486975,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MEGAN,SPIVEY,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486974,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-JILLIAN,RUGER,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486973,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SETIYIAN,SURTAN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486972,,30,,ADVENT HEALTH TAMPA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486971,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,PROGRESSIVE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486970,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KIMBERLY,CANZONERI,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486969,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486968,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ROBERT,GARDNER,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486967,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GENERAL,DIRECT,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486966,,30,,ADVENT HEALTH RIVERVIEW / ADVENTHEALTH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,AMICA,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486965,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,KEMPER,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486964,,30,,ADVENTHEALTH RIVERVIEW / ADVENTHEALTH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,ALLSTATE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486963,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,PROGRESSIVE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486962,,30,,ADVENT HEALTH / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GENERAL,DIRECT,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486961,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486960,,30,,ADVENT HEALTH / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NATALIA,FERNANDEZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486959,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DOMINGUEZ FREDDY,MURGUIA,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486958,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,DAIRYLAND,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486957,,30,,ADVENT HEALTH RIVERVIEW / ADVENTHEALTH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486955,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-GARCIA IKER,OCAMPO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486954,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FOTINA M,PAPAZIS,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486953,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ANATOLII,OBOLONCHYK,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486952,,30,,ADVENT HAELTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486940,,30,,ADVENTHEALTH RIVERVIEW INC / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RUTHY,MORALES,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486939,,30,,ADVENT HAETH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-FARM,STATE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486938,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-UNCHONG,LONG,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486937,,30,,ADVENTHEALTH RIVERVIEW / ADVENTHEATH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ILIARA,ACEVEDO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486936,,30,,ADVENTHEALTH RIVERVIEW INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486935,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-PRAGYA,AGARWAL,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486933,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,PROGRESSIVE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486931,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,GEICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486930,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-SUSAN,CALICCHIO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486929,,30,,ADVENT HEALTH CARROLLWOOD / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-,PROGRESSIVE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486928,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAQUEL,JULIA,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486927,,30,,ADVENT HEALTH / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-DYLAN,CALDERON,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486926,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LESLIE,GRIFFEN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486925,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VICTOR,ALVAREZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486923,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LEON,ALLEN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486922,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LUKE,GRIFFEN,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486921,,30,,ADVENT HEALTH TAMPA / UNIVERSITY COMMUNITY HOSPITAL INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ALVIA,FINLEY,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486348,,30,,GRAYSTONE RESTORATION,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-KAILIN P,ALFARO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486275,,30,,ALFARO KAILIN P,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NGUYEN BICH NHIEN,LE,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486185,,30,,HAMMOCK CREST COMMUNITY ASSOCIATION INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ERIC STEVEN,CANONICO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486042,,30,,CANONICO ERIC STEVEN,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LAW FIRM PA,HUTCHINSON,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026486033,,30,,"EMERY ASSOCIATES OF ST. PETERSBURG, INC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-TAWANA W,COLLINS,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026485917,,30,,WATERSIDE COMMUNITY ASSOCIATION INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-RAMON,LOZADA,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484871,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YUSET FLORES,PEREZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484870,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OCTAVIO H,GUTIERREZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484869,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-YUSET,PEREZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484868,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-OCTAVIO H,GUTIERREZ,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484867,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-HUGO C,AVILA,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484866,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-ADRIENNE,PICARIELLO,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484865,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-LOUIS,ABREU,,,,FL,,,,FL,,Lien,LN,2026-12-16,2026484864,,30,,FLORIDA GREEN FINANCE AUTHORITY / RENEW FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ALAN M,SMITH,,,,FL,,,,FL,,Release Lis Pendens,RELLP,2026-12-23,2026496941,,30,,HERITAGE HARBOR GOLF AND COUNTRY CLUB COMMUNITY ASSOC INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 GILBERTO JR,ARCIA,,,,FL,,,,FL,,Release Lis Pendens,RELLP,2026-12-22,2026496211,,30,,HAMPSHIRE NEIGHBORHOOD ASSOC INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MARK,NASH,,,,FL,,,,FL,,Release Lis Pendens,RELLP,2026-12-22,2026495508,,30,,BLOOMINGDALE HILLS HOA INC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5930,10 +5200,6 @@ SCOTT VINCENZO,CINELLI,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026489401,,0,Busine
 DAVID VINCENTE,PETERSON,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026488734,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 CAP LLC,RED,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026488233,,0,Business dispute,"PORTFOLIO RECOVERY ASSOCIATES, LLC",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MICHAEL,SINCLAIR,,,,FL,,,,FL,,Judgment,JUD,2026-12-17,2026487910,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-VINCENT,GIARDINA,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026486774,,0,Business dispute,ONEMAIN FINANCIAL GROUP LLC,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-INC.,BUSINESS CAPITAL PROVIDERS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485946,,0,Business dispute,"INBANK, A FOREIGN STATE CHARTERED BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-INC.,BUSINESS CAPITAL PROVIDERS,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485924,,0,Business dispute,"INBANK, A FOREIGN STATE CHARTERED BANK",Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NATHAN JHOAN,STEELY,,,,FL,,,,FL,,Judgment,JUD,2026-12-16,2026485455,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 SHUROD LAMAR SR,CLARK,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-29,2026501230,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 VINCENT EDWARD,GREEN,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-29,2026501211,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 ISIAH VINCENT,MIRANDA,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-28,2026500424,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
@@ -5952,6 +5218,4 @@ HOT WATER PEOPLE INC,THE,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,20264894
 DAVID VINCENTE,PETERSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026489111,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 MICHAEL,SINCLAIR,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026488054,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 HOME HEALTH & INDUSTRIAL SUPPLIES INC,UNIVERSAL,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-17,2026487960,,0,Business dispute,NATIONAL SCRUBS,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-MARK GERMAINE JR,JOHNSON,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485827,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
-NATHAN JHOAN,STEELY,,,,FL,,,,FL,,Certified Judgment,CCJ,2026-12-16,2026485670,,0,Business dispute,STATE OF FLORIDA,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
 DEPARTMENT OF REVENUE,FLORIDA,,,,FL,,,,FL,,Domestic Judgment,DRJUD,2026-12-22,2026496025,,0,Business dispute,FLORIDA DEPARTMENT OF REVENUE,Hillsborough County Clerk,https://publicaccess.hillsclerk.com/oripublicaccess/
